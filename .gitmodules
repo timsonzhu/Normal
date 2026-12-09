@@ -1,0 +1,3 @@
+[submodule "uni_modules/uni-login-kit"]
+	path = uni_modules/uni-login-kit
+	url = https://github.com/timsonzhu/uni-login-kit.git
